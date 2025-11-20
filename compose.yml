@@ -1,0 +1,10 @@
+services:
+  mocktest:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mocktest
+    ports:
+      - 5175:80
+    restart: unless-stopped
+    network_mode: bridge

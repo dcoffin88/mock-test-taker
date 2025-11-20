@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f1f5f9; /* slate-100 */
+  --surface: #ffffff; /* white */
+  --surface-2: #f8fafc; /* slate-50 */
+  --surface-3: #f1f5f9; /* slate-100 */
+  --primary-text: #0f172a; /* slate-900 */
+  --secondary-text: #475569; /* slate-600 */
+  --border: #cbd5e1; /* slate-300 */
+  --hover: #e2e8f0; /* slate-200 */
+}
+.dark {
+  --background: #0f172a; /* slate-900 */
+  --surface: #1f2937; /* gray-800 */
+  --surface-2: #334155; /* slate-700 */
+  --surface-3: #111827; /* gray-900 */
+  --primary-text: #f8fafc; /* slate-50 */
+  --secondary-text: #94a3b8; /* slate-400 */
+  --border: #334155; /* slate-700 */
+  --hover: #374151; /* gray-700 */
+}
+
+body {
+  @apply bg-theme-background text-theme-primary-text transition-colors duration-300;
+}
+
+.markdown-content > *:first-child {
+  display: inline;
+}
+
+.markdown-content p:not(:first-child) {
+  margin-top: 0.75rem;
+}
+
+.markdown-content ul, .markdown-content ol {
+  list-style-position: inside;
+  margin-top: 0.75rem;
+  padding-left: 1rem;
+}
+.markdown-content ul {
+  list-style-type: disc;
+}
+.markdown-content ol {
+    list-style-type: decimal;
+}
+
+.markdown-content code {
+  @apply bg-theme-surface-3 text-red-500 dark:text-yellow-400 rounded-md px-1.5 py-0.5 text-sm font-mono;
+}
+
+.markdown-content strong {
+    @apply font-bold;
+}
+
+.markdown-content em {
+    @apply italic;
+}
